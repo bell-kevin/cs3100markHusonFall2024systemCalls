@@ -1,0 +1,9 @@
+Kevin Bell
+Dr. Huson
+CS 3100 - Operating Systems
+Fall 2024
+Creating System Calls in XV6
+
+Answer: What Could Cause This Output?
+
+The type of output we're seeing, where the magic number fluctuates unpredictably, is likely caused by the concurrent execution of multiple processes on different CPUs, leading to race conditions. Each process might be modifying the shared magic field without proper synchronization, resulting in different CPUs reading and writing to the same memory location simultaneously, causing unexpected results.
